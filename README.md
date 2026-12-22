@@ -13,7 +13,7 @@ QA, QC, UX, UI, Tech Evangelism
  --- 
 
 ## Old Profile:
-@tobias-b-besemer
+https://github.com/Tobias-B-Besemer
 
  ---
 
@@ -22,17 +22,17 @@ Here are some ideas to get you started:
 -->
 ## Here are some Infos about me:
 - 🔭 I’m currently working on ...
-     ... Android as a full PC Replacement.
+     Android as a full PC Replacement.
 - 🌱 I’m currently learning ...
-     ... Android Application Development.
+     Android Application Development.
 - 👯 I’m looking to collaborate on ...
-     ... Android Applications Development.
+     Android Applications Development.
 - 🤔 I’m looking for help with ...
-     ... learning to develop Android Applications.
+     learning to develop Android Applications.
 - 💬 Ask me about ...
-     ... Android OSS Apps for Android as full PC Replacement.
+     Android OSS Apps for Android as full PC Replacement.
 - 📫 How to reach me: ...
-     ... Discord: tobias.b.besemer
+     Discord: tobias.b.besemer
 - ⚡ Fun fact: ...
-     ... born 1979.
+     born 1979.
 <!-- - 😄 Pronouns: ... -->
