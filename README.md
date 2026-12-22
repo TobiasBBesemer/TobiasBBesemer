@@ -12,6 +12,7 @@ Old Profile: @tobias-b-besemer
 <!--
 Here are some ideas to get you started:
 -->
+Here are some Infos about me:
 - 🔭 I’m currently working on ...
      ... Android as a full PC Replacement.
 - 🌱 I’m currently learning ...
@@ -24,7 +25,6 @@ Here are some ideas to get you started:
      ... Android OSS Apps for Android as full PC Replacement.
 - 📫 How to reach me: ...
      ... Discord: tobias.b.besemer
-<!-- - 😄 Pronouns: ... -->
 - ⚡ Fun fact: ...
      ... born 1979.
-  
+<!-- - 😄 Pronouns: ... -->
