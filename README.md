@@ -1,18 +1,26 @@
-## Hi there 👋
-
 <!--
 **TobiasBBesemer/TobiasBBesemer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 -->
+
+## Hi there 👋
 I'm Tobi.
+
  ---
-Doing: QA, QC, UX, UI, Tech Evangelism
+
+## Doing:
+QA, QC, UX, UI, Tech Evangelism
+
  --- 
-Old Profile: @tobias-b-besemer
+
+## Old Profile:
+@tobias-b-besemer
+
  ---
+
 <!--
 Here are some ideas to get you started:
 -->
-Here are some Infos about me:
+## Here are some Infos about me:
 - 🔭 I’m currently working on ...
      ... Android as a full PC Replacement.
 - 🌱 I’m currently learning ...
