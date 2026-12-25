@@ -35,6 +35,6 @@ Here are some ideas to get you started:
  --- 
 
 ## URLs:
-Homepage: (https://TobiasBBesemer.github.io)
-Profile: (https://github.com/TobiasBBesemer)
-Old Profile: (https://github.com/Tobias-B-Besemer)
+- Homepage: <https://TobiasBBesemer.github.io>
+- Profile: <https://github.com/TobiasBBesemer>
+- Old Profile: <https://github.com/Tobias-B-Besemer>
